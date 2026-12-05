@@ -1,5 +1,5 @@
 h1{
-    color: red;
+    color: purple;
 }
 #card{
     border-style: solid;
@@ -18,4 +18,21 @@ h1{
     border-radius: 10px;
     padding: 4px;
     margin-bottom: 10px;
+}
+#navbar{
+    
+    border-style: solid;
+    text-align: center;
+    background-color: lightblue;
+    margin-bottom: 2%;
+    padding: 10px;
+    
+}
+#navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+body{
+    margin: 0;
 }
